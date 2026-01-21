@@ -1,0 +1,5 @@
+[script.js](https://github.com/user-attachments/files/24778808/script.js)
+[styles.css](https://github.com/user-attachments/files/24778809/styles.css)
+![fondo](https://github.com/user-attachments/assets/77796d6d-0518-4b7b-9a39-4cd1f594890f)
+![ADMIN](https://github.com/user-attachments/assets/a1163d32-e76e-42c1-9569-23170bfb9aa8)
+[index.html](https://github.com/user-attachments/files/24778811/index.html)
